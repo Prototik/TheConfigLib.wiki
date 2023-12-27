@@ -1,3 +1,5 @@
+## Repository declarations
+
 First of all you need to add repositories below:
 
 ### Gradle Groovy
@@ -33,6 +35,8 @@ maven("https://maven.aur.rocks/snapshots") {
     }
 }
 ```
+
+If you plan to only use release versions of TCL you can omit snapshots repository.
 
 ## Add TCL artifacts
 
